@@ -1,4 +1,4 @@
-# Database Id 생성 전략 By 창현
+JPA의 @Id 생성 전략에 관한 내용입니다.
 
 ### Identity
 - 기본 키 생성을 DB에 위임 (ex MySql의 Auto_Increment, PostgreSql)
