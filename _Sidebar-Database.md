@@ -1,1 +1,1 @@
-<h1> Database와 관련된 내용을 정리하였습니다. </h1>
+<h1> Database </h1>
