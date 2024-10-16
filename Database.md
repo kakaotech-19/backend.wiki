@@ -1,5 +1,6 @@
-# Database Id 생성 전략 By 창현
+Database에 대한 고민과 학습을 정리한 Wiki 입니다.
 
+<details value = "test" > <h1> Database Id 생성 전략 </h1>
 ### Identity
 - 기본 키 생성을 DB에 위임 (ex MySql의 Auto_Increment, PostgreSql)
 - Insert 쿼리가 실행되면 DB가 ID를 생성한다.
@@ -22,3 +23,4 @@
 ### Auto
 - DB 방언에 맞춰 생성 전략을 자동으로 생성됨.
 ex) Oracle 이라면 Sequence를 생성해서 ID 할당함, 따라서 잘 알아보고 설정해야됨.
+ </details>
