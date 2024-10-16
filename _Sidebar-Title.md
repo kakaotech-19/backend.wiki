@@ -1,3 +1,6 @@
 <h1> Database </h1>
+ <li> 
+    <ul> [@Id 생성 전략](https://github.com/kakaotech-19/todaktodak-api/wiki/Database-Id-%EC%83%9D%EC%84%B1-%EC%A0%84%EB%9E%B5) </ul>
+</li>
 <h1> Java </h1>
 <h1> Spring </h1>
