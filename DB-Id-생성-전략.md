@@ -1,4 +1,4 @@
-# Database Id 생성 전략
+# Database Id 생성 전략 By 창현
 
 ### Identity
 - 기본 키 생성을 DB에 위임 (ex MySql의 Auto_Increment, PostgreSql)
