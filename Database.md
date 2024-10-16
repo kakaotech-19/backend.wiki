@@ -1,6 +1,7 @@
 Database에 대한 고민과 학습을 정리한 Wiki 입니다.
 
 <details> <summary> Database Id 생성 전략 </summary>
+
 ### Identity
 - 기본 키 생성을 DB에 위임 (ex MySql의 Auto_Increment, PostgreSql)
 - Insert 쿼리가 실행되면 DB가 ID를 생성한다.
