@@ -9,4 +9,5 @@
 <ul>
     <li> <a href="https://github.com/kakaotech-19/todaktodak-api/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0-%EC%9D%B8%EC%A6%9D,-%EC%9D%B8%EA%B0%80-%EC%97%90%EB%9F%AC%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0"> 스프링 시큐리티 인증, 인가 에러에 대한 고찰 </a></li>
     <li> <a href="https://github.com/kakaotech-19/todaktodak-api/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BB%A4%EC%8A%A4%ED%85%80-%EC%9D%B8%EC%A6%9D-%EC%A0%95%EB%B3%B4%EB%A1%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0"> 스프링 커스텀 인증 정보로 테스트하기 </a></li>
+    <li> <a href="https://github.com/kakaotech-19/todaktodak-api/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-@ConfigurationProperties%EB%A1%9C-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0"> 스프링 @ConfigurationProperties로 환경 변수 관리하기 </a></li>
 </ul>
