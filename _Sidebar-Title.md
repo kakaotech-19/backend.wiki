@@ -12,3 +12,6 @@
     <li> <a href="https://github.com/kakaotech-19/todaktodak-api/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-@ConfigurationProperties%EB%A1%9C-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0"> 스프링 @ConfigurationProperties로 환경 변수 관리하기 </a></li>
 </ul>
 <h1> 리팩토링 </h1>
+<ul>
+    <li> <a href="https://github.com/kakaotech-19/todaktodak-api/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8,-Jmeter%EC%99%80-K6"> 부하테스트, Jmeter와 K6 </a></li>
+</ul>
